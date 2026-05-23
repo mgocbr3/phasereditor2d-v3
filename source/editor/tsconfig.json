@@ -22,6 +22,9 @@
             "path": "./plugins/phasereditor2d.spine/src"
         },
         {
+            "path": "./plugins/phasereditor2d.enable3d/src"
+        },
+        {
             "path": "./plugins/phasereditor2d.blocks/src"
         },       
         {

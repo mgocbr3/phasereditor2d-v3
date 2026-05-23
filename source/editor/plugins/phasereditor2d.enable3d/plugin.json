@@ -1,0 +1,8 @@
+{
+    "id": "phasereditor2d.enable3d",
+    "priority": -90,
+    "scripts": [
+        "scripts/enable3d.phaser-extension.min.js",
+        "_out/phasereditor2d.enable3d.js"
+    ]
+}

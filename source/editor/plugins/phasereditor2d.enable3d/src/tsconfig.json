@@ -1,0 +1,14 @@
+{
+    "extends": "../../../tsconfig-base.json",
+    "compilerOptions": {
+        "outFile": "../_out/phasereditor2d.enable3d.js"
+    },
+    "references": [
+        {
+            "path": "../../phasereditor2d.phaser/src"
+        }
+    ],
+    "exclude": [
+        "../_out/"
+    ]
+}
