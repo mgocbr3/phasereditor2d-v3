@@ -1,0 +1,11 @@
+{
+  "extends": "@tsconfig/node18/tsconfig.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "src",
+    "lib": ["es2023", "dom"],
+
+    "allowJs": true
+  },
+  "include": ["src/**/*", "../common/src/typesCustom.d.ts", "../common/src/ammo.d.ts"]
+}
